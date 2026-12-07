@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 432" width="760" height="432"><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4691e"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6feb"/></marker></defs><rect x="0" y="0" width="760" height="432" fill="#ffffff"/>
+<text x="20" y="30" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="bold" text-anchor="start">Inside a BGA solder joint: the layers, and where each kind of failure splits</text>
+<text x="20" y="50" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Cross-section, not to scale. The IMC and finish are a few micrometers; the ball is hundreds.</text>
+<rect x="70" y="74" width="300" height="30" rx="0" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<text x="220" y="94" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle">BGA package substrate</text>
+<rect x="165" y="104" width="110" height="8" rx="0" fill="#f3dcc6" stroke="#b87333" stroke-width="1.2"/>
+<path d="M168,112 C 112,140 112,226 160,256 L 280,256 C 328,226 328,140 272,112 Z" fill="#c8cdd3" stroke="#8c959f" stroke-width="1.2"/>
+<text x="220" y="180" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="middle">solder</text>
+<text x="220" y="197" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">(ball + paste)</text>
+<rect x="156" y="256" width="128" height="6" rx="0" fill="#d4691e"/>
+<rect x="154" y="262" width="132" height="7" rx="0" fill="#d0d7de" stroke="#8c959f" stroke-width="1.2"/>
+<rect x="150" y="269" width="140" height="15" rx="0" fill="#f3dcc6" stroke="#b87333" stroke-width="1.2"/>
+<rect x="40" y="266" width="100" height="18" rx="0" fill="#dcf2e3" stroke="#2e8540" stroke-width="1.2"/>
+<rect x="300" y="266" width="100" height="18" rx="0" fill="#dcf2e3" stroke="#2e8540" stroke-width="1.2"/>
+<rect x="40" y="284" width="360" height="60" rx="0" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<text x="220" y="320" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle">laminate (resin + glass)</text>
+<text x="90" y="279" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#2e8540" font-weight="normal" text-anchor="middle">mask</text>
+<text x="350" y="279" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#2e8540" font-weight="normal" text-anchor="middle">mask</text>
+<line x1="372" y1="89" x2="432" y2="85" stroke="#8c959f" stroke-width="1"/>
+<circle cx="372" cy="89" r="2.5" fill="#57606a"/>
+<text x="440" y="87" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="start">Package side</text>
+<text x="440" y="102" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">component pad and substrate</text>
+<line x1="302" y1="150" x2="432" y2="146" stroke="#8c959f" stroke-width="1"/>
+<circle cx="302" cy="150" r="2.5" fill="#57606a"/>
+<text x="440" y="148" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="start">Solder, SAC305</text>
+<text x="440" y="163" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">split ball / paste: head-in-pillow (9.6)</text>
+<line x1="286" y1="259" x2="432" y2="202" stroke="#8c959f" stroke-width="1"/>
+<circle cx="286" cy="259" r="2.5" fill="#57606a"/>
+<text x="440" y="204" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="start">IMC, a few µm</text>
+<text x="440" y="219" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">brittle if thick (many reflows) or gold-rich</text>
+<line x1="288" y1="265" x2="432" y2="246" stroke="#8c959f" stroke-width="1"/>
+<circle cx="288" cy="265" r="2.5" fill="#57606a"/>
+<text x="440" y="248" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="start">Finish layer: nickel for ENIG/ENEPIG</text>
+<text x="440" y="263" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">(OSP, silver, tin dissolve) · black pad here</text>
+<line x1="286" y1="283" x2="432" y2="310" stroke="#8c959f" stroke-width="1"/>
+<circle cx="286" cy="283" r="2.5" fill="#57606a"/>
+<text x="440" y="312" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="start">Copper pad</text>
+<text x="440" y="327" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">lifted pad: adhesion, rework heat</text>
+<line x1="402" y1="334" x2="432" y2="350" stroke="#8c959f" stroke-width="1"/>
+<circle cx="402" cy="334" r="2.5" fill="#57606a"/>
+<text x="440" y="352" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="start">Laminate resin under the pad</text>
+<text x="440" y="367" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">crack in resin: pad cratering (0.13)</text>
+<rect x="40" y="376" width="700" height="44" rx="6" fill="#dbe7ff" stroke="#2f6feb" stroke-width="1.2"/>
+<text x="56" y="394" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">In a cross-section, find where it split. A split inside the nickel points to the board (black pad); ball/paste,</text>
+<text x="56" y="411" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">IMC, copper and resin splits need evidence from both sides (9.7). Compare with a good joint from the same board.</text></svg>

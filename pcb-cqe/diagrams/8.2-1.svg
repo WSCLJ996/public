@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f2328"/></marker>
+<marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#d4691e"/></marker></defs>
+<rect x="0" y="0" width="760" height="400" fill="#ffffff"/>
+<text x="20" y="28" font-size="15" font-weight="bold" fill="#1f2328">RA vs ED copper: grain shape decides how fast a bend crack grows</text>
+<text x="20" y="48" font-size="12" fill="#57606a">Cross-sections through the foil thickness (sketch, not to scale)</text>
+<rect x="20" y="62" width="345" height="320" rx="6" fill="#eef1f4" stroke="#8c959f"/>
+<text x="34" y="86" font-size="14" font-weight="bold" fill="#1f2328">ED copper: columns</text>
+<rect x="395" y="62" width="345" height="320" rx="6" fill="#eef1f4" stroke="#8c959f"/>
+<text x="409" y="86" font-size="14" font-weight="bold" fill="#1f2328">RA copper: flattened layers</text>
+<rect x="45" y="110" width="290" height="120" fill="#f3dcc6" stroke="#b87333" stroke-width="1.5"/>
+<path d="M69.0,110.0 L69.0,140.0 L63.0,170.0 L64.0,200.0 L67.0,230.0" fill="none" stroke="#b87333" stroke-width="1.2"/>
+<path d="M89.0,110.0 L87.0,140.0 L87.0,170.0 L91.0,200.0 L86.0,230.0" fill="none" stroke="#b87333" stroke-width="1.2"/>
+<path d="M110.0,110.0 L104.0,140.0 L106.0,170.0 L105.0,200.0 L104.0,230.0" fill="none" stroke="#b87333" stroke-width="1.2"/>
+<path d="M139.0,110.0 L138.0,140.0 L139.0,170.0 L135.0,200.0 L139.0,230.0" fill="none" stroke="#b87333" stroke-width="1.2"/>
+<path d="M159.0,110.0 L158.0,140.0 L158.0,170.0 L159.0,200.0 L159.0,230.0" fill="none" stroke="#b87333" stroke-width="1.2"/>
+<path d="M187.0,110.0 L188.0,140.0 L187.0,170.0 L188.0,200.0 L188.0,230.0" fill="none" stroke="#b87333" stroke-width="1.2"/>
+<path d="M204.0,110.0 L202.0,140.0 L208.0,170.0 L206.0,200.0 L204.0,230.0" fill="none" stroke="#b87333" stroke-width="1.2"/>
+<path d="M226.0,110.0 L224.0,140.0 L225.0,170.0 L222.0,200.0 L222.0,230.0" fill="none" stroke="#b87333" stroke-width="1.2"/>
+<path d="M241.0,110.0 L243.0,140.0 L242.0,170.0 L240.0,200.0 L246.0,230.0" fill="none" stroke="#b87333" stroke-width="1.2"/>
+<path d="M264.0,110.0 L262.0,140.0 L264.0,170.0 L260.0,200.0 L258.0,230.0" fill="none" stroke="#b87333" stroke-width="1.2"/>
+<path d="M284.0,110.0 L286.0,140.0 L287.0,170.0 L284.0,200.0 L288.0,230.0" fill="none" stroke="#b87333" stroke-width="1.2"/>
+<path d="M314.0,110.0 L312.0,140.0 L309.0,170.0 L311.0,200.0 L311.0,230.0" fill="none" stroke="#b87333" stroke-width="1.2"/>
+<path d="M185,110 L187,150 L184,190 L186,228" fill="none" stroke="#d4691e" stroke-width="3"/>
+<line x1="245" y1="100" x2="191" y2="140" stroke="#d4691e" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="249" y="100" font-size="12" fill="#d4691e">crack runs straight down</text>
+<text x="40" y="258" font-size="12" fill="#1f2328">Grains grow as columns standing up</text>
+<text x="40" y="275" font-size="12" fill="#1f2328">through the thickness.</text>
+<text x="40" y="292" font-size="12" fill="#1f2328">A crack follows the column boundaries:</text>
+<text x="40" y="309" font-size="12" fill="#1f2328">a short, direct path across the foil.</text>
+<text x="40" y="326" font-size="12" fill="#1f2328">No strong direction in the plane.</text>
+<text x="40" y="343" font-size="12" fill="#1f2328">Elongation at break: low (a few % for standard ED)</text>
+<text x="40" y="360" font-size="12" fill="#1f2328">Use: static (flex-to-install) bends.</text>
+<rect x="420" y="110" width="290" height="120" fill="#f3dcc6" stroke="#b87333" stroke-width="1.5"/>
+<line x1="458.0" y1="110.0" x2="458.0" y2="125.0" stroke="#b87333" stroke-width="1"/>
+<line x1="536.0" y1="110.0" x2="536.0" y2="125.0" stroke="#b87333" stroke-width="1"/>
+<line x1="623.0" y1="110.0" x2="623.0" y2="125.0" stroke="#b87333" stroke-width="1"/>
+<line x1="420" y1="125.0" x2="710" y2="125.0" stroke="#b87333" stroke-width="1.2"/>
+<line x1="430.0" y1="125.0" x2="430.0" y2="140.0" stroke="#b87333" stroke-width="1"/>
+<line x1="504.0" y1="125.0" x2="504.0" y2="140.0" stroke="#b87333" stroke-width="1"/>
+<line x1="583.0" y1="125.0" x2="583.0" y2="140.0" stroke="#b87333" stroke-width="1"/>
+<line x1="659.0" y1="125.0" x2="659.0" y2="140.0" stroke="#b87333" stroke-width="1"/>
+<line x1="420" y1="140.0" x2="710" y2="140.0" stroke="#b87333" stroke-width="1.2"/>
+<line x1="425.0" y1="140.0" x2="425.0" y2="155.0" stroke="#b87333" stroke-width="1"/>
+<line x1="487.0" y1="140.0" x2="487.0" y2="155.0" stroke="#b87333" stroke-width="1"/>
+<line x1="576.0" y1="140.0" x2="576.0" y2="155.0" stroke="#b87333" stroke-width="1"/>
+<line x1="653.0" y1="140.0" x2="653.0" y2="155.0" stroke="#b87333" stroke-width="1"/>
+<line x1="420" y1="155.0" x2="710" y2="155.0" stroke="#b87333" stroke-width="1.2"/>
+<line x1="454.0" y1="155.0" x2="454.0" y2="170.0" stroke="#b87333" stroke-width="1"/>
+<line x1="544.0" y1="155.0" x2="544.0" y2="170.0" stroke="#b87333" stroke-width="1"/>
+<line x1="625.0" y1="155.0" x2="625.0" y2="170.0" stroke="#b87333" stroke-width="1"/>
+<line x1="694.0" y1="155.0" x2="694.0" y2="170.0" stroke="#b87333" stroke-width="1"/>
+<line x1="420" y1="170.0" x2="710" y2="170.0" stroke="#b87333" stroke-width="1.2"/>
+<line x1="424.0" y1="170.0" x2="424.0" y2="185.0" stroke="#b87333" stroke-width="1"/>
+<line x1="510.0" y1="170.0" x2="510.0" y2="185.0" stroke="#b87333" stroke-width="1"/>
+<line x1="582.0" y1="170.0" x2="582.0" y2="185.0" stroke="#b87333" stroke-width="1"/>
+<line x1="670.0" y1="170.0" x2="670.0" y2="185.0" stroke="#b87333" stroke-width="1"/>
+<line x1="420" y1="185.0" x2="710" y2="185.0" stroke="#b87333" stroke-width="1.2"/>
+<line x1="431.0" y1="185.0" x2="431.0" y2="200.0" stroke="#b87333" stroke-width="1"/>
+<line x1="513.0" y1="185.0" x2="513.0" y2="200.0" stroke="#b87333" stroke-width="1"/>
+<line x1="600.0" y1="185.0" x2="600.0" y2="200.0" stroke="#b87333" stroke-width="1"/>
+<line x1="680.0" y1="185.0" x2="680.0" y2="200.0" stroke="#b87333" stroke-width="1"/>
+<line x1="420" y1="200.0" x2="710" y2="200.0" stroke="#b87333" stroke-width="1.2"/>
+<line x1="432.0" y1="200.0" x2="432.0" y2="215.0" stroke="#b87333" stroke-width="1"/>
+<line x1="512.0" y1="200.0" x2="512.0" y2="215.0" stroke="#b87333" stroke-width="1"/>
+<line x1="578.0" y1="200.0" x2="578.0" y2="215.0" stroke="#b87333" stroke-width="1"/>
+<line x1="641.0" y1="200.0" x2="641.0" y2="215.0" stroke="#b87333" stroke-width="1"/>
+<line x1="420" y1="215.0" x2="710" y2="215.0" stroke="#b87333" stroke-width="1.2"/>
+<line x1="437.0" y1="215.0" x2="437.0" y2="230.0" stroke="#b87333" stroke-width="1"/>
+<line x1="512.0" y1="215.0" x2="512.0" y2="230.0" stroke="#b87333" stroke-width="1"/>
+<line x1="579.0" y1="215.0" x2="579.0" y2="230.0" stroke="#b87333" stroke-width="1"/>
+<line x1="660.0" y1="215.0" x2="660.0" y2="230.0" stroke="#b87333" stroke-width="1"/>
+<path d="M550.0,110.0 L572.0,117.5 L572.0,125.0 L546.0,132.5 L546.0,140.0 L568.0,147.5 L568.0,155.0" fill="none" stroke="#d4691e" stroke-width="3"/>
+<line x1="635" y1="100" x2="580" y2="132" stroke="#d4691e" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="570" y="100" font-size="12" fill="#d4691e">crack must zig-zag</text>
+<line x1="440" y1="246" x2="540" y2="246" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="550" y="250" font-size="12" fill="#1f2328">rolling direction (MD)</text>
+<text x="415" y="275.0" font-size="12" fill="#1f2328">Grains flattened and stretched along</text>
+<text x="415" y="290.5" font-size="12" fill="#1f2328">the rolling direction, like pastry.</text>
+<text x="415" y="306.0" font-size="12" fill="#1f2328">A crack must cross many boundaries,</text>
+<text x="415" y="321.5" font-size="12" fill="#1f2328">so it grows slowly.</text>
+<text x="415" y="337.0" font-size="12" fill="#1f2328">Run traces along the grain in a bend.</text>
+<text x="415" y="352.5" font-size="12" fill="#1f2328">Elongation at break: higher (check the datasheet)</text>
+<text x="415" y="368.0" font-size="12" fill="#1f2328">Use: dynamic flex, hinges, foldables.</text>
+</svg>

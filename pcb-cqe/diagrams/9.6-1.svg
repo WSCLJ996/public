@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" width="760" height="480"><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4691e"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6feb"/></marker></defs><rect x="0" y="0" width="760" height="480" fill="#ffffff"/>
+<text x="20" y="30" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="bold" text-anchor="start">Good BGA joint, head-in-pillow and non-wet open, and how warpage opens the gap</text>
+<text x="20" y="50" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Top: one ball after reflow (not to scale). Bottom: package and board shapes at peak temperature, exaggerated.</text>
+<rect x="20" y="64" width="226" height="190" rx="6" fill="#ffffff" stroke="#8c959f" stroke-width="1.2"/>
+<text x="133.0" y="84" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="middle">Good joint</text>
+<rect x="63.0" y="94" width="140" height="14" rx="0" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<rect x="107.0" y="108" width="52" height="5" rx="0" fill="#f3dcc6" stroke="#b87333" stroke-width="1.2"/>
+<rect x="63.0" y="200" width="140" height="14" rx="0" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<rect x="105.0" y="194" width="56" height="6" rx="0" fill="#f3dcc6" stroke="#b87333" stroke-width="1.2"/>
+<path d="M107.0,113 C 83.0,135 83.0,175 105.0,194 L 161.0,194 C 183.0,175 183.0,135 159.0,113 Z" fill="#c8cdd3" stroke="#8c959f" stroke-width="1.2"/>
+<text x="133.0" y="232" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">ball and paste merged into</text>
+<text x="133.0" y="247" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">one joint, collapsed onto pad</text>
+<rect x="267" y="64" width="226" height="190" rx="6" fill="#ffffff" stroke="#8c959f" stroke-width="1.2"/>
+<text x="380.0" y="84" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="middle">Head-in-pillow (HiP)</text>
+<rect x="310.0" y="94" width="140" height="14" rx="0" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<rect x="354.0" y="108" width="52" height="5" rx="0" fill="#f3dcc6" stroke="#b87333" stroke-width="1.2"/>
+<rect x="310.0" y="200" width="140" height="14" rx="0" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<rect x="352.0" y="194" width="56" height="6" rx="0" fill="#f3dcc6" stroke="#b87333" stroke-width="1.2"/>
+<circle cx="380.0" cy="140" r="27" fill="#c8cdd3" stroke="#8c959f" stroke-width="1.2"/>
+<path d="M352.0,194 Q 380.0,162 408.0,194 Z" fill="#c8cdd3" stroke="#8c959f" stroke-width="1.2"/>
+<line x1="366.0" y1="168" x2="394.0" y2="168" stroke="#d4691e" stroke-width="3"/>
+<text x="420.0" y="172" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#d4691e" font-weight="normal" text-anchor="start">oxide</text>
+<text x="420.0" y="186" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#d4691e" font-weight="normal" text-anchor="start">line</text>
+<text x="380.0" y="232" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">ball rests on reflowed paste:</text>
+<text x="380.0" y="247" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">touching, not fused</text>
+<rect x="514" y="64" width="226" height="190" rx="6" fill="#ffffff" stroke="#8c959f" stroke-width="1.2"/>
+<text x="627.0" y="84" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" font-weight="bold" text-anchor="middle">Non-wet open (NWO)</text>
+<rect x="557.0" y="94" width="140" height="14" rx="0" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<rect x="601.0" y="108" width="52" height="5" rx="0" fill="#f3dcc6" stroke="#b87333" stroke-width="1.2"/>
+<rect x="557.0" y="200" width="140" height="14" rx="0" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<rect x="599.0" y="194" width="56" height="6" rx="0" fill="#f3dcc6" stroke="#b87333" stroke-width="1.2"/>
+<ellipse cx="627.0" cy="143" rx="30" ry="30" fill="#c8cdd3" stroke="#8c959f" stroke-width="1.2"/>
+<line x1="599.0" y1="190" x2="655.0" y2="190" stroke="#8c959f" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="667.0" y="182" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#d4691e" font-weight="normal" text-anchor="start">bare</text>
+<text x="667.0" y="196" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#d4691e" font-weight="normal" text-anchor="start">pad</text>
+<text x="627.0" y="232" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">paste left with the ball;</text>
+<text x="627.0" y="247" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">bare pad never wetted</text>
+<path d="M120,296 Q380,341 640,296 L640,312 Q380,357 120,312 Z" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<text x="380" y="331" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle">BGA package</text>
+<path d="M80,390 Q380,345 680,390 L680,416 Q380,371 80,416 Z" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<text x="380" y="386" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle">board under the package</text>
+<circle cx="151.2" cy="329.1" r="12" fill="#c8cdd3" stroke="#8c959f" stroke-width="1"/>
+<rect x="140.2" y="372.6" width="22" height="8" rx="1" fill="#aeb6bf"/>
+<circle cx="224.0" cy="338.4" r="12" fill="#c8cdd3" stroke="#8c959f" stroke-width="1"/>
+<rect x="213.0" y="365.6" width="22" height="8" rx="1" fill="#aeb6bf"/>
+<circle cx="302.0" cy="344.5" r="12" fill="#c8cdd3" stroke="#8c959f" stroke-width="1"/>
+<rect x="291.0" y="361.0" width="22" height="8" rx="1" fill="#aeb6bf"/>
+<circle cx="380.0" cy="346.5" r="12" fill="#c8cdd3" stroke="#8c959f" stroke-width="1"/>
+<rect x="369.0" y="359.5" width="22" height="8" rx="1" fill="#aeb6bf"/>
+<circle cx="458.0" cy="344.5" r="12" fill="#c8cdd3" stroke="#8c959f" stroke-width="1"/>
+<rect x="447.0" y="361.0" width="22" height="8" rx="1" fill="#aeb6bf"/>
+<circle cx="536.0" cy="338.4" r="12" fill="#c8cdd3" stroke="#8c959f" stroke-width="1"/>
+<rect x="525.0" y="365.6" width="22" height="8" rx="1" fill="#aeb6bf"/>
+<circle cx="608.8" cy="329.1" r="12" fill="#c8cdd3" stroke="#8c959f" stroke-width="1"/>
+<rect x="597.8" y="372.6" width="22" height="8" rx="1" fill="#aeb6bf"/>
+<line x1="129.2" y1="341.076" x2="129.2" y2="372.58736" stroke="#d4691e" stroke-width="1.6"/>
+<line x1="124.19999999999999" y1="341.076" x2="134.2" y2="341.076" stroke="#d4691e" stroke-width="1.6"/>
+<line x1="124.19999999999999" y1="372.58736" x2="134.2" y2="372.58736" stroke="#d4691e" stroke-width="1.6"/>
+<text x="121.19999999999999" y="360.83168" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#d4691e" font-weight="bold" text-anchor="end">corner</text>
+<text x="121.19999999999999" y="374.83168" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#d4691e" font-weight="bold" text-anchor="end">gap</text>
+<text x="660" y="282" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">package corners</text>
+<text x="660" y="297" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">curl up</text>
+<text x="690" y="372" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">board</text>
+<text x="690" y="387" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">domes;</text>
+<text x="690" y="402" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">corners</text>
+<text x="690" y="417" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="start">drop</text>
+<text x="380" y="448" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">Opposite shapes: the gaps add. Case 9.9: 70 + 60 = 130 µm at the corners, more than a ~100 µm paste deposit can bridge.</text>
+<text x="380" y="466" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle">Center balls still touch; corner balls lift, oxidize and come back down as head-in-pillow.</text></svg>

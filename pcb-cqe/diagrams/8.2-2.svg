@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ar" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="#57606a"/></marker></defs>
+<rect width="760" height="520" fill="#ffffff"/>
+<text x="20" y="28" font-size="15" font-weight="bold" fill="#1f2328">Single-sided flex stack-ups with coverlay and stiffener (not to scale)</text>
+<text x="20" y="60" font-size="14" font-weight="bold" fill="#1f2328">A. Adhesive-based ("3-layer") FCCL</text>
+<rect x="40" y="80" width="30" height="20" fill="#dbe7ff" stroke="#2f6feb"/>
+<rect x="150" y="80" width="320" height="20" fill="#dbe7ff" stroke="#2f6feb"/>
+<rect x="40" y="100" width="30" height="18" fill="#fbe3d0" stroke="#d4691e"/>
+<rect x="150" y="100" width="320" height="18" fill="#fbe3d0" stroke="#d4691e"/>
+<rect x="40" y="118" width="430" height="14" fill="#fbe3d0" stroke="#d4691e"/>
+<rect x="78" y="118" width="64" height="14" fill="#b87333"/>
+<rect x="175" y="118" width="26" height="14" fill="#b87333"/>
+<rect x="223" y="118" width="26" height="14" fill="#b87333"/>
+<rect x="271" y="118" width="26" height="14" fill="#b87333"/>
+<rect x="319" y="118" width="26" height="14" fill="#b87333"/>
+<rect x="367" y="118" width="26" height="14" fill="#b87333"/>
+<rect x="415" y="118" width="26" height="14" fill="#b87333"/>
+<rect x="40" y="132" width="430" height="14" fill="#fbe3d0" stroke="#d4691e"/>
+<rect x="40" y="146" width="430" height="20" fill="#dbe7ff" stroke="#2f6feb"/>
+<rect x="300" y="166" width="170" height="8" fill="#eef1f4" stroke="#8c959f"/>
+<rect x="300" y="174" width="170" height="28" fill="#dcf2e3" stroke="#2e8540"/>
+
+
+
+
+
+
+
+<line x1="472" y1="90.0" x2="496" y2="80" stroke="#57606a"/>
+<text x="500" y="84" font-size="12" fill="#1f2328">Coverlay polyimide, often 12.5–25 µm</text>
+<line x1="472" y1="109.0" x2="496" y2="102" stroke="#57606a"/>
+<text x="500" y="106" font-size="12" fill="#1f2328">Coverlay adhesive, often about 25 µm</text>
+<line x1="472" y1="125.0" x2="496" y2="124" stroke="#57606a"/>
+<text x="500" y="128" font-size="12" fill="#1f2328">Copper (RA or ED), e.g. 12–18 µm</text>
+<line x1="472" y1="139.0" x2="496" y2="146" stroke="#57606a"/>
+<text x="500" y="150" font-size="12" fill="#1f2328">Base adhesive (acrylic or epoxy)</text>
+<line x1="472" y1="156.0" x2="496" y2="168" stroke="#57606a"/>
+<text x="500" y="172" font-size="12" fill="#1f2328">Base polyimide film, often 12.5–50 µm</text>
+<line x1="472" y1="170.0" x2="496" y2="190" stroke="#57606a"/>
+<text x="500" y="194" font-size="12" fill="#1f2328">PSA or thermosetting adhesive</text>
+<line x1="472" y1="188.0" x2="496" y2="212" stroke="#57606a"/>
+<text x="500" y="216" font-size="12" fill="#1f2328">Stiffener: FR-4, PI, stainless or Al</text>
+<text x="42" y="74" font-size="11" fill="#57606a"></text>
+<text x="56" y="218" font-size="12" fill="#57606a">coverlay opening exposes the pad</text>
+<line x1="110" y1="206" x2="110" y2="116" stroke="#57606a" marker-end="url(#ar)"/>
+<text x="300" y="218" font-size="12" fill="#57606a">stiffened area (no bending)</text>
+<text x="20" y="270" font-size="14" font-weight="bold" fill="#1f2328">B. Adhesiveless ("2-layer") FCCL: thinner, no acrylic in the stack</text>
+<rect x="40" y="290" width="30" height="20" fill="#dbe7ff" stroke="#2f6feb"/>
+<rect x="150" y="290" width="320" height="20" fill="#dbe7ff" stroke="#2f6feb"/>
+<rect x="40" y="310" width="30" height="18" fill="#fbe3d0" stroke="#d4691e"/>
+<rect x="150" y="310" width="320" height="18" fill="#fbe3d0" stroke="#d4691e"/>
+<rect x="40" y="328" width="430" height="14" fill="#fbe3d0" stroke="#d4691e"/>
+<rect x="78" y="328" width="64" height="14" fill="#b87333"/>
+<rect x="175" y="328" width="26" height="14" fill="#b87333"/>
+<rect x="223" y="328" width="26" height="14" fill="#b87333"/>
+<rect x="271" y="328" width="26" height="14" fill="#b87333"/>
+<rect x="319" y="328" width="26" height="14" fill="#b87333"/>
+<rect x="367" y="328" width="26" height="14" fill="#b87333"/>
+<rect x="415" y="328" width="26" height="14" fill="#b87333"/>
+<rect x="40" y="342" width="430" height="20" fill="#dbe7ff" stroke="#2f6feb"/>
+<rect x="300" y="362" width="170" height="8" fill="#eef1f4" stroke="#8c959f"/>
+<rect x="300" y="370" width="170" height="28" fill="#dcf2e3" stroke="#2e8540"/>
+
+
+
+
+
+
+<line x1="472" y1="300.0" x2="496" y2="290" stroke="#57606a"/>
+<text x="500" y="294" font-size="12" fill="#1f2328">Coverlay polyimide, often 12.5–25 µm</text>
+<line x1="472" y1="319.0" x2="496" y2="312" stroke="#57606a"/>
+<text x="500" y="316" font-size="12" fill="#1f2328">Coverlay adhesive, often about 25 µm</text>
+<line x1="472" y1="335.0" x2="496" y2="334" stroke="#57606a"/>
+<text x="500" y="338" font-size="12" fill="#1f2328">Copper (RA or ED), e.g. 12–18 µm</text>
+<line x1="472" y1="352.0" x2="496" y2="356" stroke="#57606a"/>
+<text x="500" y="360" font-size="12" fill="#1f2328">Base polyimide film, often 12.5–50 µm</text>
+<line x1="472" y1="366.0" x2="496" y2="378" stroke="#57606a"/>
+<text x="500" y="382" font-size="12" fill="#1f2328">PSA or thermosetting adhesive</text>
+<line x1="472" y1="384.0" x2="496" y2="400" stroke="#57606a"/>
+<text x="500" y="404" font-size="12" fill="#1f2328">Stiffener: FR-4, PI, stainless or Al</text>
+<text x="42" y="284" font-size="11" fill="#57606a"></text>
+<text x="56" y="416" font-size="12" fill="#57606a">no adhesive between copper and base film</text>
+<rect x="20" y="436" width="720" height="70" rx="6" fill="#eef1f4" stroke="#8c959f"/>
+<text x="34" y="458" font-size="12" fill="#1f2328">Coverlay on top roughly balances the base film below, so the copper sits near the middle of the stack (neutral axis, 8.5).</text>
+<text x="34" y="476" font-size="12" fill="#1f2328">The base adhesive in A is the weak point: low Tg, high expansion when hot, smears in drilling.</text>
+<text x="34" y="494" font-size="12" fill="#1f2328">Stiffener edges and coverlay opening edges are sudden steps in stiffness: keep them out of bend areas.</text>
+</svg>

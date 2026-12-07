@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="760" height="500" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ar" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="#57606a"/></marker></defs>
+<rect width="760" height="500" fill="#ffffff"/>
+<text x="20" y="28" font-size="15" font-weight="bold" fill="#1f2328">Rigid-flex transition zone: 4-layer example, cross-section (not to scale)</text>
+<rect x="30" y="130" width="390" height="8" fill="#b87333" stroke="none"/>
+<rect x="30" y="138" width="390" height="36" fill="#eef1f4" stroke="#8c959f"/>
+<rect x="30" y="174" width="390" height="16" fill="#dcf2e3" stroke="#2e8540"/>
+<rect x="30" y="190" width="330" height="14" fill="#dcf2e3" stroke="#2e8540"/>
+<rect x="360" y="190" width="370" height="14" fill="#fbe3d0" stroke="#d4691e"/>
+<rect x="30" y="204" width="700" height="8" fill="#b87333" stroke="none"/>
+<rect x="30" y="212" width="700" height="20" fill="#dbe7ff" stroke="#2f6feb"/>
+<rect x="30" y="232" width="700" height="8" fill="#b87333" stroke="none"/>
+<rect x="30" y="240" width="330" height="14" fill="#dcf2e3" stroke="#2e8540"/>
+<rect x="360" y="240" width="370" height="14" fill="#fbe3d0" stroke="#d4691e"/>
+<rect x="30" y="254" width="390" height="16" fill="#dcf2e3" stroke="#2e8540"/>
+<rect x="30" y="270" width="390" height="36" fill="#eef1f4" stroke="#8c959f"/>
+<rect x="30" y="306" width="390" height="8" fill="#b87333" stroke="none"/>
+<rect x="128" y="124" width="54" height="6" fill="#b87333" stroke="none"/>
+<rect x="128" y="314" width="54" height="6" fill="#b87333" stroke="none"/>
+<rect x="140" y="124" width="6" height="196" fill="#b87333" stroke="none"/>
+<rect x="164" y="124" width="6" height="196" fill="#b87333" stroke="none"/>
+<rect x="146" y="124" width="18" height="196" fill="#ffffff" stroke="none"/>
+<path d="M420,190 Q424,178 438,190 Z" fill="#2e8540"/>
+<path d="M420,254 Q424,266 438,254 Z" fill="#2e8540"/>
+<line x1="420" y1="96" x2="420" y2="330" stroke="#d4691e" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="230" y="122" font-size="13" font-weight="bold" fill="#57606a">RIGID AREA</text>
+<text x="600" y="122" font-size="13" font-weight="bold" fill="#57606a">FLEX AREA</text>
+<text x="30" y="62" font-size="12" fill="#1f2328">Plated hole: passes through FR-4, no-flow prepreg and PI.</text>
+<text x="30" y="78" font-size="12" fill="#1f2328">Keep acrylic adhesive out of this area.</text>
+<line x1="155" y1="84" x2="155" y2="120" stroke="#57606a" marker-end="url(#ar)"/>
+<text x="432" y="62" font-size="12" fill="#d4691e">Transition zone: stiffness changes suddenly.</text>
+<text x="432" y="78" font-size="12" fill="#d4691e">Bends should start well away from this edge.</text>
+<text x="444" y="152" font-size="12" fill="#1f2328">Rigid layers removed: only the flex</text>
+<text x="444" y="167" font-size="12" fill="#1f2328">core and coverlay remain.</text>
+<text x="444" y="182" font-size="11" fill="#2e8540">strain relief bead (optional)</text>
+<text x="444" y="284" font-size="12" fill="#1f2328">Bikini coverlay: covers the flex area and</text>
+<text x="444" y="299" font-size="12" fill="#1f2328">runs a short way (typically under 1 mm)</text>
+<text x="444" y="314" font-size="12" fill="#1f2328">into the rigid area, gripped there.</text>
+<line x1="440" y1="280" x2="363" y2="251" stroke="#57606a" marker-end="url(#ar)"/>
+<text x="200" y="352" font-size="12" fill="#1f2328">No-flow prepreg: bonds the rigid caps, hardly flows, stops at the rigid edge.</text>
+<line x1="300" y1="340" x2="300" y2="264" stroke="#57606a" marker-end="url(#ar)"/>
+<text x="30" y="352" font-size="12" fill="#1f2328">FR-4 rigid cap</text>
+<line x1="60" y1="340" x2="60" y2="300" stroke="#57606a" marker-end="url(#ar)"/>
+<rect x="20" y="372" width="720" height="52" rx="6" fill="#eef1f4" stroke="#8c959f"/>
+<text x="34" y="394" font-size="12" fill="#1f2328">The flex core (copper, polyimide, copper) runs through the whole board. Rigid caps are laminated only where the board</text>
+<text x="34" y="412" font-size="12" fill="#1f2328">must be stiff. Holes stay in the rigid area, away from coverlay adhesive; bends stay in the flex area, away from the edge.</text>
+<rect x="30" y="446" width="18" height="14" fill="#b87333" stroke="#b87333"/>
+<text x="54" y="458" font-size="12" fill="#1f2328">copper</text>
+<rect x="119.6" y="446" width="18.0" height="14" fill="#eef1f4" stroke="#8c959f"/>
+<text x="143.6" y="458" font-size="12" fill="#1f2328">FR-4 core</text>
+<rect x="229.0" y="446" width="18.0" height="14" fill="#dcf2e3" stroke="#2e8540"/>
+<text x="253.0" y="458" font-size="12" fill="#1f2328">no-flow prepreg</text>
+<rect x="378.0" y="446" width="18.0" height="14" fill="#dbe7ff" stroke="#2f6feb"/>
+<text x="402.0" y="458" font-size="12" fill="#1f2328">polyimide core</text>
+<rect x="520.4" y="446" width="18.0" height="14" fill="#fbe3d0" stroke="#d4691e"/>
+<text x="544.4" y="458" font-size="12" fill="#1f2328">coverlay (PI + adhesive)</text>
+<text x="30" y="484" font-size="11" fill="#57606a">Layer thicknesses exaggerated. Real coverlay and copper are tens of micrometers; FR-4 caps are often 0.1–0.5 mm.</text>
+</svg>

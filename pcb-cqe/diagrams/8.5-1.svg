@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ar" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="#1f2328"/></marker>
+<marker id="ar2" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto"><path d="M8,0 L0,3 L8,6 z" fill="#1f2328"/></marker></defs>
+<rect width="760" height="470" fill="#ffffff"/>
+<text x="20" y="28" font-size="15" font-weight="bold" fill="#1f2328">Neutral axis and bend strain: same bend, copper in two positions</text>
+<rect x="20" y="44" width="250" height="300" rx="6" fill="#eef1f4" stroke="#8c959f"/>
+<text x="34" y="66" font-size="13" font-weight="bold" fill="#1f2328">A strip bent to radius R</text>
+<path d="M25,300 A120,120 0 0 1 265,300 L235,300 A90,90 0 0 0 55,300 Z" fill="#dbe7ff" stroke="#2f6feb"/>
+<path d="M40.0,300 A105.0,105.0 0 0 1 250.0,300" fill="none" stroke="#1f2328" stroke-dasharray="6,4" stroke-width="1.5"/>
+<line x1="145" y1="300" x2="84.8" y2="214.0" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ar)"/>
+<circle cx="145" cy="300" r="3" fill="#1f2328"/>
+<text x="107" y="270" font-size="13" font-weight="bold" fill="#1f2328">R</text>
+<text x="96" y="160" font-size="12" fill="#d4691e">outside: stretched (+)</text>
+<text x="160" y="276" font-size="11" fill="#2f6feb">inside:</text>
+<text x="160" y="291" font-size="11" fill="#2f6feb">squeezed (−)</text>
+<text x="34" y="322" font-size="12" fill="#1f2328">dashed line = neutral axis:</text>
+<text x="34" y="337" font-size="12" fill="#1f2328">no stretch, no squeeze</text>
+<rect x="290" y="44" width="450" height="164" rx="6" fill="#ffffff" stroke="#8c959f"/>
+<text x="304" y="66" font-size="13" font-weight="bold" fill="#1f2328">1. Copper at the surface (no coverlay)</text>
+<rect x="304" y="80" width="170" height="12" fill="#b87333" stroke="#b87333"/>
+<text x="482" y="90.0" font-size="11" fill="#57606a">copper 18 µm</text>
+<rect x="304" y="92" width="170" height="20" fill="#fbe3d0" stroke="#d4691e"/>
+<text x="482" y="106.0" font-size="11" fill="#57606a">adhesive</text>
+<rect x="304" y="112" width="170" height="48" fill="#dbe7ff" stroke="#2f6feb"/>
+<text x="482" y="140.0" font-size="11" fill="#57606a">base polyimide</text>
+<line x1="298" y1="120" x2="476" y2="120" stroke="#1f2328" stroke-dasharray="6,4" stroke-width="1.5"/>
+<line x1="640" y1="76" x2="640" y2="164" stroke="#8c959f"/>
+<path d="M640,120 L700.0,80 L640,80 Z" fill="#fbe3d0" stroke="#d4691e"/>
+<path d="M640,120 L580.0,160 L640,160 Z" fill="#dbe7ff" stroke="#2f6feb"/>
+<text x="606" y="72" font-size="11" fill="#57606a">strain</text>
+<line x1="580" y1="80" x2="710" y2="80" stroke="#b87333" stroke-width="1" stroke-dasharray="2,2"/>
+<text x="304" y="200" font-size="12" font-weight="bold" fill="#d4691e">strain ≈ T ÷ (2 × R) = 0.10 ÷ 2.0 = 5%</text>
+<rect x="290" y="216" width="450" height="164" rx="6" fill="#ffffff" stroke="#8c959f"/>
+<text x="304" y="238" font-size="13" font-weight="bold" fill="#1f2328">2. Balanced: copper on the neutral axis</text>
+<rect x="304" y="252" width="170" height="26" fill="#dbe7ff" stroke="#2f6feb"/>
+<text x="482" y="269.0" font-size="11" fill="#57606a">coverlay polyimide</text>
+<rect x="304" y="278" width="170" height="14" fill="#fbe3d0" stroke="#d4691e"/>
+<text x="482" y="289.0" font-size="11" fill="#57606a">coverlay adhesive</text>
+<rect x="304" y="292" width="170" height="12" fill="#b87333" stroke="#b87333"/>
+<text x="482" y="302.0" font-size="11" fill="#57606a">copper 18 µm</text>
+<rect x="304" y="304" width="170" height="14" fill="#fbe3d0" stroke="#d4691e"/>
+<text x="482" y="315.0" font-size="11" fill="#57606a">adhesive</text>
+<rect x="304" y="318" width="170" height="26" fill="#dbe7ff" stroke="#2f6feb"/>
+<text x="482" y="335.0" font-size="11" fill="#57606a">base polyimide</text>
+<line x1="298" y1="298" x2="476" y2="298" stroke="#1f2328" stroke-dasharray="6,4" stroke-width="1.5"/>
+<line x1="640" y1="248" x2="640" y2="348" stroke="#8c959f"/>
+<path d="M640,298 L700.0,252 L640,252 Z" fill="#fbe3d0" stroke="#d4691e"/>
+<path d="M640,298 L580.0,344 L640,344 Z" fill="#dbe7ff" stroke="#2f6feb"/>
+<text x="606" y="244" font-size="11" fill="#57606a">strain</text>
+<line x1="580" y1="292" x2="710" y2="292" stroke="#b87333" stroke-width="1" stroke-dasharray="2,2"/>
+<text x="304" y="372" font-size="12" font-weight="bold" fill="#d4691e">strain in copper ≈ t(Cu) ÷ (2 × R) = 0.018 ÷ 2.0 = 0.9%</text>
+<rect x="20" y="388" width="720" height="70" rx="6" fill="#eef1f4" stroke="#8c959f"/>
+<text x="34" y="410" font-size="12" fill="#1f2328">Example: flex T = 0.10 mm, bend radius R = 1.0 mm. Strain grows with distance from the neutral axis (0.13).</text>
+<text x="34" y="428" font-size="12" fill="#1f2328">Copper yields at about 0.1–0.2% strain, so both cases bend the copper plastically: fine once, costly if repeated.</text>
+<text x="34" y="446" font-size="12" fill="#1f2328">At R = 10 mm (100 × T), case 2 drops to about 0.09%: roughly elastic, which is why dynamic flex needs large radii.</text>
+</svg>

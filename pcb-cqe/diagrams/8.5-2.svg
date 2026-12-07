@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="470" fill="#ffffff"/>
+<text x="20" y="28" font-size="15" font-weight="bold" fill="#1f2328">Bend-area layout, seen from above: don't and do</text>
+<rect x="20" y="44" width="350" height="404" rx="6" fill="#ffffff" stroke="#d4691e" stroke-width="1.5"/>
+<text x="34" y="68" font-size="14" font-weight="bold" fill="#d4691e">DON'T</text>
+<rect x="40" y="84" width="310" height="180" fill="#dbe7ff" stroke="#2f6feb"/>
+<rect x="160" y="84" width="70" height="180" fill="#fbe3d0" opacity="0.8"/>
+<line x1="195.0" y1="78" x2="195.0" y2="270" stroke="#d4691e" stroke-dasharray="5,4"/>
+<text x="162" y="284" font-size="11" fill="#d4691e">bend zone</text>
+<rect x="216" y="90" width="128" height="168" fill="none" stroke="#2e8540" stroke-width="2" stroke-dasharray="7,3"/>
+<text x="280" y="104" font-size="11" fill="#2e8540">stiffener</text>
+<path d="M50,110 L175,110 L205,126 L270,126" fill="none" stroke="#b87333" stroke-width="5"/>
+<circle cx="190" cy="98" r="9" fill="#d4691e"/>
+<text x="190" y="102" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<line x1="50" y1="150" x2="270" y2="150" stroke="#b87333" stroke-width="5"/>
+<circle cx="195" cy="150" r="8" fill="#b87333"/><circle cx="195" cy="150" r="3.5" fill="#ffffff"/>
+<circle cx="172" cy="136" r="9" fill="#d4691e"/>
+<text x="172" y="140" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="50" y="180" width="220" height="30" fill="#b87333"/>
+<circle cx="195" cy="195" r="9" fill="#d4691e"/>
+<text x="195" y="199" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<line x1="50" y1="236" x2="180" y2="236" stroke="#b87333" stroke-width="5"/>
+<rect x="180" y="226" width="26" height="20" fill="#b87333"/>
+<rect x="174" y="220" width="38" height="32" fill="none" stroke="#1f2328" stroke-dasharray="3,2"/>
+<circle cx="224" cy="236" r="9" fill="#d4691e"/>
+<text x="224" y="240" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="226" cy="166" r="9" fill="#d4691e"/>
+<text x="226" y="170" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="36" y="304" font-size="12" fill="#1f2328">1  Trace changes direction inside the bend</text>
+<text x="36" y="322" font-size="12" fill="#1f2328">2  Via (stiff island) inside the bend</text>
+<text x="36" y="340" font-size="12" fill="#1f2328">3  Solid copper plane across the bend</text>
+<text x="36" y="358" font-size="12" fill="#1f2328">4  Coverlay opening edge and pad in the bend;</text>
+<text x="50" y="376" font-size="12" fill="#1f2328">sharp trace-to-pad corner</text>
+<text x="36" y="394" font-size="12" fill="#1f2328">5  Stiffener edge inside the bend zone</text>
+<text x="36" y="428" font-size="11" fill="#57606a">dashed box = coverlay opening; green dashes = stiffener</text>
+<rect x="390" y="44" width="350" height="404" rx="6" fill="#ffffff" stroke="#2e8540" stroke-width="1.5"/>
+<text x="404" y="68" font-size="14" font-weight="bold" fill="#2e8540">DO</text>
+<rect x="410" y="84" width="310" height="180" fill="#dbe7ff" stroke="#2f6feb"/>
+<rect x="530" y="84" width="70" height="180" fill="#fbe3d0" opacity="0.8"/>
+<line x1="565.0" y1="78" x2="565.0" y2="270" stroke="#d4691e" stroke-dasharray="5,4"/>
+<text x="532" y="284" font-size="11" fill="#d4691e">bend zone</text>
+<rect x="640" y="90" width="74" height="168" fill="none" stroke="#2e8540" stroke-width="2" stroke-dasharray="7,3"/>
+<text x="650" y="104" font-size="11" fill="#2e8540">stiffener</text>
+<line x1="420" y1="110" x2="640" y2="110" stroke="#b87333" stroke-width="5"/>
+<line x1="420" y1="150" x2="640" y2="150" stroke="#b87333" stroke-width="5"/>
+<circle cx="565" cy="98" r="9" fill="#2e8540"/>
+<text x="565" y="102" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="450" cy="150" r="8" fill="#b87333"/><circle cx="450" cy="150" r="3.5" fill="#ffffff"/>
+<circle cx="450" cy="132" r="9" fill="#2e8540"/>
+<text x="450" y="136" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="420" y="174" width="220" height="34" fill="none" stroke="#b87333" stroke-width="2"/>
+<line x1="420" y1="174" x2="420" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="420" y1="208" x2="420" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="420" y1="188" x2="434" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="420" y1="194" x2="434" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="420" y1="202" x2="448" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="420" y1="180" x2="448" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="428" y1="208" x2="462" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="428" y1="174" x2="462" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="442" y1="208" x2="476" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="442" y1="174" x2="476" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="456" y1="208" x2="490" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="456" y1="174" x2="490" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="470" y1="208" x2="504" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="470" y1="174" x2="504" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="484" y1="208" x2="518" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="484" y1="174" x2="518" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="498" y1="208" x2="532" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="498" y1="174" x2="532" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="512" y1="208" x2="546" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="512" y1="174" x2="546" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="526" y1="208" x2="560" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="526" y1="174" x2="560" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="540" y1="208" x2="574" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="540" y1="174" x2="574" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="554" y1="208" x2="588" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="554" y1="174" x2="588" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="568" y1="208" x2="602" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="568" y1="174" x2="602" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="582" y1="208" x2="616" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="582" y1="174" x2="616" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="596" y1="208" x2="630" y2="174" stroke="#b87333" stroke-width="1.5"/>
+<line x1="596" y1="174" x2="630" y2="208" stroke="#b87333" stroke-width="1.5"/>
+<line x1="610" y1="208" x2="640" y2="178" stroke="#b87333" stroke-width="1.5"/>
+<line x1="610" y1="174" x2="640" y2="204" stroke="#b87333" stroke-width="1.5"/>
+<line x1="624" y1="208" x2="640" y2="192" stroke="#b87333" stroke-width="1.5"/>
+<line x1="624" y1="174" x2="640" y2="190" stroke="#b87333" stroke-width="1.5"/>
+<line x1="638" y1="208" x2="640" y2="206" stroke="#b87333" stroke-width="1.5"/>
+<line x1="638" y1="174" x2="640" y2="176" stroke="#b87333" stroke-width="1.5"/>
+<circle cx="565" cy="191" r="9" fill="#2e8540"/>
+<text x="565" y="195" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<line x1="420" y1="236" x2="470" y2="236" stroke="#b87333" stroke-width="5"/>
+<path d="M470,233.5 L486,226 L486,246 L470,238.5 Z" fill="#b87333"/>
+<rect x="486" y="226" width="26" height="20" fill="#b87333"/>
+<rect x="480" y="220" width="38" height="32" fill="none" stroke="#1f2328" stroke-dasharray="3,2"/>
+<circle cx="532" cy="236" r="9" fill="#2e8540"/>
+<text x="532" y="240" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="650" cy="166" r="9" fill="#2e8540"/>
+<text x="650" y="170" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="406" y="304" font-size="12" fill="#1f2328">1  Traces straight, perpendicular to the bend line</text>
+<text x="406" y="322" font-size="12" fill="#1f2328">2  Vias and pads outside the bend</text>
+<text x="406" y="340" font-size="12" fill="#1f2328">3  Hatched copper instead of a solid plane</text>
+<text x="406" y="358" font-size="12" fill="#1f2328">4  Pad and coverlay opening outside the bend;</text>
+<text x="420" y="376" font-size="12" fill="#1f2328">teardrop where the trace meets the pad</text>
+<text x="406" y="394" font-size="12" fill="#1f2328">5  Stiffener edge well away from the bend zone</text>
+<text x="406" y="428" font-size="11" fill="#57606a">dashed box = coverlay opening; green dashes = stiffener</text>
+</svg>

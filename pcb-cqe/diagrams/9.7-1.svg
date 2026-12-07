@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 510" width="760" height="510"><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4691e"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6feb"/></marker></defs><rect x="0" y="0" width="760" height="510" fill="#ffffff"/>
+<text x="20" y="30" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="bold" text-anchor="start">Board or assembly? A decision chart for solder joint complaints</text>
+<text x="20" y="50" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Sort the failures first, then cut. Most real cases end with evidence on both sides.</text>
+<rect x="220" y="66" width="320" height="38" rx="6" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<text x="380.0" y="89.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">Joint complaint: opens, poor wetting, voids at SMT or test</text>
+<rect x="200" y="128" width="360" height="46" rx="6" fill="#dbe7ff" stroke="#2f6feb" stroke-width="1.2"/>
+<text x="380.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="middle">Do failures follow board lot, date code</text>
+<text x="380.0" y="162.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="middle">or panel position?</text>
+<rect x="590" y="120" width="150" height="86" rx="6" fill="#fbe3d0" stroke="#d4691e" stroke-width="1.2"/>
+<text x="665.0" y="144.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="middle">Board suspect</text>
+<text x="665.0" y="159.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">retained samples:</text>
+<text x="665.0" y="174.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">J-STD-003, XRF,</text>
+<text x="665.0" y="189.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">pads, mask, moiré</text>
+<rect x="200" y="206" width="360" height="46" rx="6" fill="#dbe7ff" stroke="#2f6feb" stroke-width="1.2"/>
+<text x="380.0" y="225.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="middle">Do they follow line, stencil, paste lot,</text>
+<text x="380.0" y="240.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="middle">profile, part lot or storage?</text>
+<rect x="20" y="198" width="150" height="86" rx="6" fill="#dcf2e3" stroke="#2e8540" stroke-width="1.2"/>
+<text x="95.0" y="222.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="middle">Assembly suspect</text>
+<text x="95.0" y="237.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">SPI data, measured</text>
+<text x="95.0" y="252.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">profile, nitrogen,</text>
+<text x="95.0" y="267.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">bake and floor time</text>
+<rect x="200" y="282" width="360" height="46" rx="6" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<text x="380.0" y="301.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">Neither alone, or both: run a failing and a</text>
+<text x="380.0" y="316.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">good board lot through the same assembly</text>
+<rect x="130" y="352" width="500" height="44" rx="6" fill="#dbe7ff" stroke="#2f6feb" stroke-width="1.2"/>
+<text x="380.0" y="370.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="middle">Section through joint and pad (after X-ray, dye and pry):</text>
+<text x="380.0" y="385.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="middle">where did it split?</text>
+<line x1="380" y1="104" x2="380" y2="125" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="560" y1="151" x2="587" y2="151" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="573" y="144" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="middle">yes</text>
+<line x1="380" y1="174" x2="380" y2="203" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="390" y="193" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start">no</text>
+<line x1="200" y1="229" x2="173" y2="229" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="187" y="222" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="middle">yes</text>
+<line x1="380" y1="252" x2="380" y2="279" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="390" y="269" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start">no</text>
+<line x1="380" y1="328" x2="380" y2="349" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M665,206 L665,374 L633,374" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M95,284 L95,374 L127,374" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="20" y="420" width="170" height="58" rx="6" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<text x="105.0" y="438.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="middle">Ball / paste or pad</text>
+<text x="105.0" y="453.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">HiP or NWO: warpage</text>
+<text x="105.0" y="468.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">+ paste volume, flux</text>
+<line x1="380" y1="396" x2="105.0" y2="417" stroke="#8c959f" stroke-width="1.2" marker-end="url(#arr)"/>
+<rect x="203" y="420" width="170" height="58" rx="6" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<text x="288.0" y="438.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="middle">Solder / IMC</text>
+<text x="288.0" y="453.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">profile, heat cycles,</text>
+<text x="288.0" y="468.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">gold content</text>
+<line x1="380" y1="396" x2="288.0" y2="417" stroke="#8c959f" stroke-width="1.2" marker-end="url(#arr)"/>
+<rect x="386" y="420" width="170" height="58" rx="6" fill="#fbe3d0" stroke="#d4691e" stroke-width="1.2"/>
+<text x="471.0" y="438.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="middle">Inside the nickel</text>
+<text x="471.0" y="453.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">black pad:</text>
+<text x="471.0" y="468.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">board (ENIG)</text>
+<line x1="380" y1="396" x2="471.0" y2="417" stroke="#8c959f" stroke-width="1.2" marker-end="url(#arr)"/>
+<rect x="569" y="420" width="170" height="58" rx="6" fill="#eef1f4" stroke="#8c959f" stroke-width="1.2"/>
+<text x="654.0" y="438.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="bold" text-anchor="middle">Resin under pad</text>
+<text x="654.0" y="453.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">cratering: laminate</text>
+<text x="654.0" y="468.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="normal" text-anchor="middle">+ bending stress</text>
+<line x1="380" y1="396" x2="654.0" y2="417" stroke="#8c959f" stroke-width="1.2" marker-end="url(#arr)"/>
+<text x="20" y="500" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="start">Orange: points to the board. Gray: needs data from both sides. Always compare with a good joint and a good lot.</text></svg>
